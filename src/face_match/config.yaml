@@ -1,0 +1,5 @@
+# Khớp khuôn mặt selfie với ảnh chân dung trên giấy tờ
+face_match:
+  model: face-embed-v3
+  match_threshold: 0.80
+  max_image_kb: 800
