@@ -1,0 +1,6 @@
+# Cổng xác thực định danh: đối chiếu số giấy tờ với họ tên, ngày sinh
+id_verify:
+  gateway_url: https://id-gateway.sandbox.example
+  timeout_seconds: 10
+  max_attempts: 5
+  backoff_seconds: 2
