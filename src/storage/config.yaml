@@ -1,0 +1,6 @@
+# Lưu ảnh giấy tờ và selfie của hồ sơ eKYC
+storage:
+  bucket: ekyc-images-demo
+  region: ap-southeast-1
+  prefix: sessions/
+  retention_days: 365
