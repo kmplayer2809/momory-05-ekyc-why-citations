@@ -1,0 +1,5 @@
+# OCR giấy tờ tuỳ thân
+ocr:
+  engine: ocr-v2
+  min_confidence: 0.75
+  max_captures: 5
