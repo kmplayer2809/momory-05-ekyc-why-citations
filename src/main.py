@@ -35,3 +35,7 @@ async def upload_selfie(session_id: str, card_image: UploadFile = File(...), sel
     save_images(session_id, {"card.jpg": card_bytes, "selfie.jpg": selfie_bytes})
     return {"session_id": session_id, "identity": identity, "face": face,
             "approved": identity["status"] == "ok" and face["matched"]}
+
+
+# == ghi chú thay đổi ==
+# - API: trả 409 khi phiên chưa có giấy tờ
