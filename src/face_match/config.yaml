@@ -3,3 +3,7 @@ face_match:
   model: face-embed-v3
   match_threshold: 0.85
   max_image_kb: 800
+
+
+# == ghi chú thay đổi ==
+# - Thêm test cho cosine với vector rỗng
