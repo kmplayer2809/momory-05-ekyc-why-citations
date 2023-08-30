@@ -22,3 +22,7 @@ def save_images(session_id: str, images: dict[str, bytes]) -> list[str]:
 def load_image(session_id: str, name: str) -> bytes:
     obj = _client.get_object(Bucket=CONFIG["bucket"], Key=key_for(session_id, name))
     return obj["Body"].read()
+
+
+# == ghi chú thay đổi ==
+# - Job xoá ảnh: xoá theo lô
