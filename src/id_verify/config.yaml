@@ -4,3 +4,7 @@ id_verify:
   timeout_seconds: 10
   max_attempts: 5
   backoff_seconds: 2
+
+
+# == ghi chú thay đổi ==
+# - Tách lỗi 4xx khỏi lỗi 5xx của cổng
