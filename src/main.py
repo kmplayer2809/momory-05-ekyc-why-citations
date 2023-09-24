@@ -40,3 +40,4 @@ async def upload_selfie(session_id: str, card_image: UploadFile = File(...), sel
 # == ghi chú thay đổi ==
 # - API: trả 409 khi phiên chưa có giấy tờ
 # - API: trả 409 khi phiên chưa có giấy tờ
+# - Gộp kết quả định danh và khuôn mặt vào phản hồi
