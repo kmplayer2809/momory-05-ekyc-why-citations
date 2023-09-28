@@ -27,3 +27,7 @@ def lookup(id_number: str, full_name: str, dob: str) -> dict:
         if attempt < CONFIG["max_attempts"]:
             time.sleep(CONFIG["backoff_seconds"] * attempt)
     raise GatewayError(f"cổng xác thực định danh lỗi sau {CONFIG['max_attempts']} lần") from last
+
+
+# == ghi chú thay đổi ==
+# - Backoff tăng dần giữa các lần gọi cổng
