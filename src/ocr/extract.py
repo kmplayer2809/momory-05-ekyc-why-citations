@@ -24,3 +24,7 @@ def read_id_card(image: bytes) -> dict | None:
     if number is None:
         return None
     return {"id_number": number, "lines": lines}
+
+
+# == ghi chú thay đổi ==
+# - Ghi lý do chụp hỏng để thống kê
