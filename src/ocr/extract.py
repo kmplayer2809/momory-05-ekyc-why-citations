@@ -28,3 +28,4 @@ def read_id_card(image: bytes) -> dict | None:
 
 # == ghi chú thay đổi ==
 # - Ghi lý do chụp hỏng để thống kê
+# - OCR: bỏ dòng có độ tin cậy thấp
