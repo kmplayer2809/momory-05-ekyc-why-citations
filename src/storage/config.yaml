@@ -4,3 +4,7 @@ storage:
   region: ap-southeast-1
   prefix: sessions/
   retention_days: 365
+
+
+# == ghi chú thay đổi ==
+# - Log số ảnh đã xoá mỗi đêm
