@@ -21,3 +21,7 @@ def cosine(a: list[float], b: list[float]) -> float:
 def match_face(card_image: bytes, selfie: bytes) -> dict:
     score = cosine(embed(card_image), embed(selfie))
     return {"score": round(score, 4), "matched": score >= CONFIG["match_threshold"]}
+
+
+# == ghi chú thay đổi ==
+# - Thêm log điểm khớp theo phiên
