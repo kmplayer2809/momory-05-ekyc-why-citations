@@ -31,3 +31,4 @@ def lookup(id_number: str, full_name: str, dob: str) -> dict:
 
 # == ghi chú thay đổi ==
 # - Backoff tăng dần giữa các lần gọi cổng
+# - Thêm metric thời gian phản hồi cổng định danh
