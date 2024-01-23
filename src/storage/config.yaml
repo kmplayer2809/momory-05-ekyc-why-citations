@@ -3,7 +3,7 @@ storage:
   bucket: ekyc-images-demo
   region: ap-southeast-1
   prefix: sessions/
-  retention_days: 365
+  retention_days: 30
 
 
 # == ghi chú thay đổi ==
