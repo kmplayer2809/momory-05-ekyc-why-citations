@@ -23,3 +23,7 @@ class CaptureSession:
     def note(self, reason: str) -> None:
         """Ghi lý do lần chụp hỏng (mờ, loá, mất góc) để thống kê."""
         self.failures.append(reason)
+
+
+# == ghi chú thay đổi ==
+# - Nhận số giấy tờ có dấu cách
