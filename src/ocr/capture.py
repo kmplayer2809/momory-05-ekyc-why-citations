@@ -27,3 +27,4 @@ class CaptureSession:
 
 # == ghi chú thay đổi ==
 # - Nhận số giấy tờ có dấu cách
+# - Chuẩn hoá ảnh trước khi OCR
