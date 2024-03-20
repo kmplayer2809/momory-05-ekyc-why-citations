@@ -17,3 +17,7 @@ def purge(now: datetime | None = None) -> int:
     for i in range(0, len(keys), 1000):  # mỗi lần xoá tối đa 1000 key
         _client.delete_objects(Bucket=CONFIG["bucket"], Delete={"Objects": [{"Key": k} for k in keys[i:i + 1000]]})
     return len(keys)
+
+
+# == ghi chú thay đổi ==
+# - Storage: đọc lại ảnh theo phiên
