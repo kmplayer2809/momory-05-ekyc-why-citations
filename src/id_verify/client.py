@@ -33,3 +33,4 @@ def lookup(id_number: str, full_name: str, dob: str) -> dict:
 # - Backoff tăng dần giữa các lần gọi cổng
 # - Thêm metric thời gian phản hồi cổng định danh
 # - Chuyển duyệt thủ công khi cổng không trả lời
+# - Tách lỗi 4xx khỏi lỗi 5xx của cổng
