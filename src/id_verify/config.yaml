@@ -2,7 +2,7 @@
 id_verify:
   gateway_url: https://id-gateway.sandbox.example
   timeout_seconds: 10
-  max_attempts: 5
+  max_attempts: 2
   backoff_seconds: 2
 
 
