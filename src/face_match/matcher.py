@@ -26,3 +26,4 @@ def match_face(card_image: bytes, selfie: bytes) -> dict:
 # == ghi chú thay đổi ==
 # - Thêm log điểm khớp theo phiên
 # - Thêm test cho cosine với vector rỗng
+# - Làm tròn điểm khớp 4 chữ số
