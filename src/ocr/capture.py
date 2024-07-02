@@ -29,3 +29,4 @@ class CaptureSession:
 # - Nhận số giấy tờ có dấu cách
 # - Chuẩn hoá ảnh trước khi OCR
 # - Ghi lý do chụp hỏng để thống kê
+# - OCR: bỏ dòng có độ tin cậy thấp
