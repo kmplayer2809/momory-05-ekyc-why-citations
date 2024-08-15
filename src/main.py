@@ -45,3 +45,4 @@ async def upload_selfie(session_id: str, card_image: UploadFile = File(...), sel
 # - API: trả 409 khi phiên chưa có giấy tờ
 # - API: thông báo lỗi chụp lại bằng tiếng Việt
 # - Thêm endpoint selfie cho luồng mở ví
+# - API: thông báo lỗi chụp lại bằng tiếng Việt
