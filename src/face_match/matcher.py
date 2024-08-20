@@ -1,6 +1,8 @@
 """Khớp khuôn mặt: so selfie với ảnh chân dung trên giấy tờ bằng vector đặc trưng."""
 import yaml
 
+from src.face_match.liveness import is_live
+
 CONFIG = yaml.safe_load(open("src/face_match/config.yaml"))["face_match"]
 
 
@@ -18,7 +20,9 @@ def cosine(a: list[float], b: list[float]) -> float:
     return dot / (na * nb) if na and nb else 0.0
 
 
-def match_face(card_image: bytes, selfie: bytes) -> dict:
+def match_face(card_image: bytes, selfie: bytes, frames: list[bytes] | None = None) -> dict:
+    if not is_live(frames or [selfie]):
+        return {"score": 0.0, "matched": False, "reason": "liveness"}
     score = cosine(embed(card_image), embed(selfie))
     return {"score": round(score, 4), "matched": score >= CONFIG["match_threshold"]}
 
