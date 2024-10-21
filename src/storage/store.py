@@ -29,3 +29,4 @@ def load_image(session_id: str, name: str) -> bytes:
 # - Thêm prefix theo phiên cho ảnh hồ sơ
 # - Storage: đọc lại ảnh theo phiên
 # - Log số ảnh đã xoá mỗi đêm
+# - Storage: đọc lại ảnh theo phiên
