@@ -33,3 +33,4 @@ def match_face(card_image: bytes, selfie: bytes, frames: list[bytes] | None = No
 # - Làm tròn điểm khớp 4 chữ số
 # - Face match: chuẩn hoá ảnh xoay ngang
 # - Thêm log điểm khớp theo phiên
+# - Face match: chuẩn hoá ảnh xoay ngang
