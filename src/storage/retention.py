@@ -22,3 +22,4 @@ def purge(now: datetime | None = None) -> int:
 # == ghi chú thay đổi ==
 # - Storage: đọc lại ảnh theo phiên
 # - Storage: đọc lại ảnh theo phiên
+# - Storage: mã hoá ảnh phía server
