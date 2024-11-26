@@ -19,3 +19,4 @@ def verify_identity(card: dict) -> dict:
 # - Tách lỗi 4xx khỏi lỗi 5xx của cổng
 # - Xác thực định danh: log mã lỗi của cổng
 # - Xác thực định danh: log mã lỗi của cổng
+# - Thêm metric thời gian phản hồi cổng định danh
