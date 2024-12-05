@@ -30,3 +30,4 @@ class CaptureSession:
 # - Chuẩn hoá ảnh trước khi OCR
 # - Ghi lý do chụp hỏng để thống kê
 # - OCR: bỏ dòng có độ tin cậy thấp
+# - OCR: bỏ dòng có độ tin cậy thấp
