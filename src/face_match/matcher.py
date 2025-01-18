@@ -35,3 +35,4 @@ def match_face(card_image: bytes, selfie: bytes, frames: list[bytes] | None = No
 # - Thêm log điểm khớp theo phiên
 # - Face match: chuẩn hoá ảnh xoay ngang
 # - Face match: chuẩn hoá ảnh xoay ngang
+# - Face match: kiểm tra kích thước ảnh trước khi trích đặc trưng
