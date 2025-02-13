@@ -36,3 +36,4 @@ def lookup(id_number: str, full_name: str, dob: str) -> dict:
 # - Tách lỗi 4xx khỏi lỗi 5xx của cổng
 # - Chuyển duyệt thủ công khi cổng không trả lời
 # - Thêm metric thời gian phản hồi cổng định danh
+# - Xác thực định danh: log mã lỗi của cổng
