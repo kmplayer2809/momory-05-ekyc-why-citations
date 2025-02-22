@@ -3,3 +3,7 @@ ocr:
   engine: ocr-v2
   min_confidence: 0.75
   max_captures: 3
+
+
+# == ghi chú thay đổi ==
+# - Chuẩn hoá ảnh trước khi OCR
